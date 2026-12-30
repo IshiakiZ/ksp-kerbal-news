@@ -9,7 +9,7 @@ with a caption under each and his mouth moving with his voice.
 
 **Version 0.1.0, the first release.** All 1,504 of its lines are voiced (ElevenLabs, the voice Robert).
 
-For Kerbal Space Program 1.12.x. **Needs [Keystone](https://github.com/IshiakiZ/ksp-keystone)**, a separate download
+For Kerbal Space Program 1.12.x, and it **needs [Keystone](https://github.com/IshiakiZ/ksp-keystone)**, a separate download
 ([on SpaceDock](https://spacedock.info/mod/4665/Keystone)): this mod does not load without it.
 
 ## Install
@@ -19,7 +19,7 @@ Copy the `KerbalNews` folder from the download into your KSP's `GameData`, besid
 ## Use
 
 Switch the channel on with **News channel** in the Keystone window (the keystone button on the game's toolbar, or Alt-K;
-Option-K on a Mac), under **Kerbal News**: that shows nothing by itself. Then in flight:
+Option-K on a Mac), under **Kerbal News**, which shows nothing by itself, and then in flight:
 
 * **Alt-N** (Option-N on a Mac) brings his window up in a corner, static first and then the newsroom. Pressed again, he signs
   off and the window folds as he finishes; pressed once more meanwhile, it folds at once.
@@ -32,8 +32,7 @@ Option-K on a Mac), under **Kerbal News**: that shows nothing by itself. Then in
   him when something is happening; the craft still answers its keys. The button at the top right puts him back.
 * **In the Keystone window:** which corner his window is in and how big, how much he talks, his voice's loudness, captions.
   With Keystone 0.11.0 (to come), four finer details in its Advanced view: how long the static lasts as he comes on, how long the box
-  takes to grow to the whole screen, how long a quiet spell lasts before he fills it, and the least time between his lines.
-  [All of them](docs/Settings.md).
+  takes to grow to the whole screen, how long a quiet spell lasts before he fills it, and the least time between his lines ([all of them](docs/Settings.md)).
 
 [What each setting does](docs/Settings.md); [the lines](docs/The-lines.md).
 

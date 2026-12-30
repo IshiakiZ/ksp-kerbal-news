@@ -16,4 +16,4 @@
   Direct3D no frame of it reached 30 ms (Windows 11, 2026-11-03). Each later time it comes up at once.
 * **Systems:** made and tried on a Mac (OpenGL). On Windows 11, on Direct3D 11 and on OpenGL, Alt-N pressed in the game on
   2026-11-03 (up, his sign-off, pressed twice at once), his lines and their captions, the whole screen with the flight beside
-  him, the close-up and the line after a recovery, each filmed every frame. Linux never run.
+  him, the close-up and the line after a recovery, each filmed every frame, and Linux was never run.
